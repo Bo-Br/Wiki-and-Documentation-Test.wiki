@@ -19,3 +19,5 @@ Bienvenue sur la documentation officielle de **Nom du Projet**.
 
 Pour toute question, ouvrez une [issue](https://github.com/user/repo/issues/new).
 
+pour tout contact : <email@email.com>
+
